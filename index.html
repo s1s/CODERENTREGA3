@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulador de Cotización - Proyecto Final</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+  <header>
+    <h1>Simulador de Cotización de Servicios</h1>
+  </header>
+  <main>
+    <section id="formulario">
+      <h2>Completa los datos</h2>
+      <form id="cotizadorForm">
+        <label for="servicio">Selecciona un servicio:</label>
+        <select id="servicio" required></select>
+        
+        <label for="cantidad">Cantidad:</label>
+        <input type="number" id="cantidad" min="1" value="1" required>
+
+        <button type="submit">Calcular</button>
+      </form>
+    </section>
+
+    <section id="resultado">
+      <h2>Resultado de la Cotización</h2>
+      <div id="detalle"></div>
+    </section>
+  </main>
+  <footer>
+    <p>Proyecto Final - Andrés Arellano</p>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>
